@@ -1,0 +1,59 @@
+# Dependencies
+
+node_modules/
+
+# Build output
+
+dist/
+build/
+
+# Vite
+
+.vite/
+
+# Logs
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+
+.env
+.env.*.local
+
+# Editor / IDE
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# TypeScript
+
+*.tsbuildinfo
+
+# ESLint cache
+
+.eslintcache
+
+# Coverage
+
+coverage/
+
+# Lock files (use apenas um gerenciador)
+
+yarn.lock
+pnpm-lock.yaml
+
+# Optional: se usar npm, NÃO ignore
+
+# package-lock.json
