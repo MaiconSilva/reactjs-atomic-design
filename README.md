@@ -257,7 +257,7 @@ This project is under the MIT license. See the [LICENSE](./LICENSE) file for det
 **Maicon Silva**
 
 - GitHub: [@MaiconSilva](https://github.com/MaiconSilva)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/maiconpsilva/)
 
 ---
 
